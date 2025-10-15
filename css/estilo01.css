@@ -1,0 +1,51 @@
+/* Estilos generales */
+body {
+    background-color: azure;
+}
+
+/* Estilos para h1 y el párrafo con enlaces (elementos 1 y 9) */
+h1, p:last-of-type {
+    text-align: center;
+    color: darkblue;
+}
+h2, p:last-of-type {
+    text-align: center;
+    color: darkblue;
+}
+
+/* Estilo para la imagen banner (elemento 2) */
+img[src="../imagenes/bannerCosta.jpg"] {
+    width: 100%;
+}
+
+/* Estilos para párrafos (elementos 3 y 5) */
+p:not(:last-of-type) {
+    text-align: justify;
+    font-size: 13pt;
+}
+
+/* Estilo para la primera imagen individual (elemento 4) */
+div:first-of-type img {
+    width: 20%;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilos para el grupo de imágenes (elementos 6, 7 y 8) */
+div:last-of-type {
+    text-align: center;
+}
+
+div:last-of-type img {
+    width: 20%;
+    margin: 0 10px;
+}
+
+/* Estilo para el párrafo con enlaces (elemento 10) */
+p:last-of-type {
+    font-size: 20pt;
+}
+
+p:last-of-type a {
+    color: red;
+}
